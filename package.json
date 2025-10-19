@@ -1,0 +1,12 @@
+{
+  "name": "hf",
+  "version": "1.0.0",
+  "description": "This guide collects vetted projects and direct links to help you quickly find valid Hacktoberfest contributions, especially for JavaScript/TypeScript and Next.js.",
+  "main": "index.js",
+  "scripts": {
+    "find": "node find.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
